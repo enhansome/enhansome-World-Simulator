@@ -23,7 +23,7 @@
                     "open_issues": 337,
                     "owner": "Stability-AI",
                     "repo": "generative-models",
-                    "stars": 27348,
+                    "stars": 27351,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:37:52.627Z"
@@ -350,7 +350,7 @@
                     "open_issues": 117,
                     "owner": "zai-org",
                     "repo": "CogVideo",
-                    "stars": 13236,
+                    "stars": 13243,
                     "topics": [
                       "cogvideox",
                       "image-to-video",
@@ -429,7 +429,7 @@
                     "open_issues": 117,
                     "owner": "zai-org",
                     "repo": "CogVideo",
-                    "stars": 13236,
+                    "stars": 13243,
                     "topics": [
                       "cogvideox",
                       "image-to-video",
@@ -457,7 +457,7 @@
                     "open_issues": 168,
                     "owner": "CompVis",
                     "repo": "taming-transformers",
-                    "stars": 6535,
+                    "stars": 6534,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:37:52.627Z"
@@ -478,7 +478,7 @@
                     "open_issues": 66,
                     "owner": "baaivision",
                     "repo": "Emu3",
-                    "stars": 2457,
+                    "stars": 2458,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:37:52.627Z"
@@ -618,7 +618,7 @@
                     "open_issues": 37,
                     "owner": "showlab",
                     "repo": "Tune-A-Video",
-                    "stars": 4352,
+                    "stars": 4351,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:37:52.627Z"
@@ -816,7 +816,7 @@
                     "open_issues": 28,
                     "owner": "hehao13",
                     "repo": "CameraCtrl",
-                    "stars": 666,
+                    "stars": 667,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:37:52.627Z"
@@ -885,7 +885,7 @@
                     "open_issues": 461,
                     "owner": "lllyasviel",
                     "repo": "ControlNet",
-                    "stars": 34159,
+                    "stars": 34162,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:37:52.627Z"
@@ -1259,7 +1259,7 @@
                         "open_issues": 7,
                         "owner": "ttlmh",
                         "repo": "Diffusion-SDF",
-                        "stars": 211,
+                        "stars": 212,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T22:37:52.627Z"
@@ -1322,7 +1322,7 @@
                         "open_issues": 134,
                         "owner": "dreamgaussian",
                         "repo": "dreamgaussian",
-                        "stars": 4367,
+                        "stars": 4366,
                         "topics": [
                           "image-to-3d",
                           "text-to-3d"
@@ -1346,7 +1346,7 @@
                         "open_issues": 20,
                         "owner": "thu-ml",
                         "repo": "prolificdreamer",
-                        "stars": 1560,
+                        "stars": 1561,
                         "topics": [
                           "diffusion-model",
                           "dreamfusion",
@@ -1544,10 +1544,10 @@
                         "language": "Python",
                         "license": "MIT",
                         "last_commit": "2026-10-27T05:03:08Z",
-                        "open_issues": 265,
+                        "open_issues": 266,
                         "owner": "microsoft",
                         "repo": "TRELLIS",
-                        "stars": 14434,
+                        "stars": 14443,
                         "topics": [
                           "3d",
                           "3d-aigc",
@@ -1574,7 +1574,7 @@
                         "open_issues": 10,
                         "owner": "CLAY-3D",
                         "repo": "OpenCLAY",
-                        "stars": 986,
+                        "stars": 987,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T22:37:52.627Z"
@@ -1644,7 +1644,7 @@
                         "open_issues": 158,
                         "owner": "xxlong0",
                         "repo": "Wonder3D",
-                        "stars": 5457,
+                        "stars": 5459,
                         "topics": [
                           "3d-aigc",
                           "3d-generation",
@@ -1670,7 +1670,7 @@
                         "open_issues": 61,
                         "owner": "cvlab-columbia",
                         "repo": "zero123",
-                        "stars": 3069,
+                        "stars": 3068,
                         "topics": [
                           "image-to-3d",
                           "novel-view-synthesis",
@@ -1697,7 +1697,7 @@
                         "open_issues": 0,
                         "owner": "guochengqian",
                         "repo": "Magic123",
-                        "stars": 1622,
+                        "stars": 1623,
                         "topics": [
                           "3d-generation",
                           "diffusion-models",
@@ -1841,7 +1841,7 @@
                         "open_issues": 123,
                         "owner": "TencentARC",
                         "repo": "InstantMesh",
-                        "stars": 4634,
+                        "stars": 4636,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T22:37:52.627Z"
@@ -1862,7 +1862,7 @@
                         "open_issues": 79,
                         "owner": "AiuniAI",
                         "repo": "Unique3D",
-                        "stars": 3598,
+                        "stars": 3599,
                         "topics": [
                           "3d-aigc",
                           "aigc",
@@ -2060,7 +2060,7 @@
                     "open_issues": 4,
                     "owner": "DreamScene-Project",
                     "repo": "DreamScene",
-                    "stars": 233,
+                    "stars": 234,
                     "topics": [
                       "3d-aigc",
                       "gaussian-splatting",
@@ -2472,7 +2472,7 @@
                     "open_issues": 5,
                     "owner": "dreamscene4d",
                     "repo": "dreamscene4d",
-                    "stars": 233,
+                    "stars": 234,
                     "topics": [
                       "video-to-4d"
                     ]
@@ -2683,7 +2683,7 @@
                     "open_issues": 72,
                     "owner": "OpenMotionLab",
                     "repo": "MotionGPT",
-                    "stars": 2007,
+                    "stars": 2008,
                     "topics": [
                       "3d-generation",
                       "chatgpt",
@@ -2712,10 +2712,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2024-09-13T19:09:40Z",
-                    "open_issues": 25,
+                    "open_issues": 26,
                     "owner": "EricGuo5513",
                     "repo": "momask-codes",
-                    "stars": 1358,
+                    "stars": 1361,
                     "topics": [
                       "3d-generation",
                       "animation",
@@ -2937,7 +2937,7 @@
                 "open_issues": 0,
                 "owner": "OpenEnvision",
                 "repo": "WorldFoundry",
-                "stars": 378,
+                "stars": 379,
                 "topics": [
                   "3d",
                   "4d",
@@ -2974,7 +2974,7 @@
                     "open_issues": 16,
                     "owner": "nvidia-cosmos",
                     "repo": "cosmos-reason1",
-                    "stars": 964,
+                    "stars": 965,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:37:52.627Z"
@@ -3149,7 +3149,7 @@
                 "open_issues": 1,
                 "owner": "AIGeeksGroup",
                 "repo": "Code2Worlds",
-                "stars": 154,
+                "stars": 155,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:37:52.627Z"
@@ -3170,7 +3170,7 @@
                 "open_issues": 9,
                 "owner": "JohnZhan2023",
                 "repo": "PerpetualWonder",
-                "stars": 80,
+                "stars": 81,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:37:52.627Z"
@@ -3287,7 +3287,7 @@
                 "open_issues": 0,
                 "owner": "facebookresearch",
                 "repo": "actionmesh",
-                "stars": 451,
+                "stars": 452,
                 "topics": [
                   "4d-generation",
                   "4d-reconstruction",
@@ -3356,7 +3356,7 @@
                 "open_issues": 2,
                 "owner": "Zhangyr2022",
                 "repo": "MoGe4D",
-                "stars": 78,
+                "stars": 79,
                 "topics": [
                   "4d-generation",
                   "video-diffusion-model"
@@ -3401,7 +3401,7 @@
                 "open_issues": 5,
                 "owner": "ant-research",
                 "repo": "4DAnyone",
-                "stars": 1546,
+                "stars": 1554,
                 "topics": [
                   "4d-gaussian-splatting",
                   "generative-ai",
@@ -3428,7 +3428,7 @@
                 "open_issues": 1,
                 "owner": "GradientSpaces",
                 "repo": "World-from-Motion",
-                "stars": 51,
+                "stars": 52,
                 "topics": [
                   "4d-generation",
                   "neurips-2026",
@@ -3454,7 +3454,7 @@
                 "open_issues": 0,
                 "owner": "AMAP-ML",
                 "repo": "plan4d",
-                "stars": 38,
+                "stars": 39,
                 "topics": []
               },
               "first_seen": "2026-11-25T21:58:19.340Z"
@@ -3721,7 +3721,7 @@
                     "open_issues": 5,
                     "owner": "Junchao-cs",
                     "repo": "SolarWM",
-                    "stars": 890,
+                    "stars": 891,
                     "topics": [
                       "acceleration",
                       "aigc",
@@ -3798,7 +3798,7 @@
                     "open_issues": 2,
                     "owner": "code-video-model",
                     "repo": "CodeVideoModel",
-                    "stars": 781,
+                    "stars": 787,
                     "topics": []
                   },
                   "first_seen": "2026-10-12T21:24:04.518Z"
@@ -3854,7 +3854,7 @@
                     "open_issues": 63,
                     "owner": "genmoai",
                     "repo": "mochi",
-                    "stars": 3769,
+                    "stars": 3772,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:37:52.627Z"
@@ -3964,7 +3964,7 @@
                         "open_issues": 13,
                         "owner": "ZiYang-xie",
                         "repo": "WorldGen",
-                        "stars": 2237,
+                        "stars": 2239,
                         "topics": [
                           "3d-generation",
                           "3d-reconstruction",
@@ -4018,7 +4018,7 @@
                 "open_issues": 83,
                 "owner": "NVlabs",
                 "repo": "GR00T-WholeBodyControl",
-                "stars": 3971,
+                "stars": 3975,
                 "topics": []
               },
               "first_seen": "2026-10-12T21:24:04.518Z"
@@ -4126,7 +4126,7 @@
                     "open_issues": 7,
                     "owner": "weihaox",
                     "repo": "awesome-digital-human",
-                    "stars": 2005,
+                    "stars": 2006,
                     "topics": [
                       "avatar",
                       "clothed-people-digitalization",
@@ -4154,7 +4154,7 @@
                         "open_issues": 41,
                         "owner": "nghorbani",
                         "repo": "human_body_prior",
-                        "stars": 993,
+                        "stars": 992,
                         "topics": [
                           "human",
                           "motion",
@@ -4261,7 +4261,7 @@
                 "open_issues": 19,
                 "owner": "feizc",
                 "repo": "FluxMusic",
-                "stars": 1714,
+                "stars": 1715,
                 "topics": []
               },
               "first_seen": "2026-08-28T22:37:52.627Z"
@@ -4332,7 +4332,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-30T15:47:55Z",
-                    "open_issues": 11,
+                    "open_issues": 13,
                     "owner": "MrNeRF",
                     "repo": "awesome-3D-gaussian-splatting",
                     "stars": 9020,
@@ -4362,7 +4362,7 @@
                     "open_issues": 5,
                     "owner": "Awesome3DGS",
                     "repo": "3D-Gaussian-Splatting-Papers",
-                    "stars": 3199,
+                    "stars": 3200,
                     "topics": [
                       "3d-gaussian-splatting",
                       "3dgs",
@@ -4433,11 +4433,11 @@
                     "id": 663016282,
                     "language": "TeX",
                     "license": null,
-                    "last_commit": "2026-11-29T10:14:12Z",
-                    "open_issues": 7,
+                    "last_commit": "2026-12-01T18:20:52Z",
+                    "open_issues": 8,
                     "owner": "yyeboah",
                     "repo": "Awesome-Text-to-3D",
-                    "stars": 616,
+                    "stars": 617,
                     "topics": [
                       "3dgs",
                       "diffusion-to-3d",
@@ -4543,7 +4543,7 @@
                     "open_issues": 35,
                     "owner": "Roblox",
                     "repo": "cube",
-                    "stars": 1353,
+                    "stars": 1355,
                     "topics": [
                       "3d",
                       "3d-aigc",
@@ -4598,7 +4598,7 @@
                     "open_issues": 7,
                     "owner": "weihaox",
                     "repo": "awesome-digital-human",
-                    "stars": 2005,
+                    "stars": 2006,
                     "topics": [
                       "avatar",
                       "clothed-people-digitalization",
@@ -4717,7 +4717,7 @@
                     "open_issues": 2,
                     "owner": "minnie-lin",
                     "repo": "Awesome-Physics-Cognition-based-Video-Generation",
-                    "stars": 333,
+                    "stars": 332,
                     "topics": [
                       "3d",
                       "4d",
@@ -4779,7 +4779,7 @@
                     "open_issues": 135,
                     "owner": "hustvl",
                     "repo": "4DGaussians",
-                    "stars": 4051,
+                    "stars": 4053,
                     "topics": [
                       "3d",
                       "computer-vision",
@@ -4811,7 +4811,7 @@
                     "open_issues": 64,
                     "owner": "ingra14m",
                     "repo": "Deformable-3D-Gaussians",
-                    "stars": 1275,
+                    "stars": 1277,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:37:52.627Z"
@@ -4940,7 +4940,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T03:09:38.127Z",
+    "last_updated": "2026-12-02T11:18:15.593Z",
     "original_repository_info": {
       "archived": false,
       "description": "[IEEE TPAMI 2026] Simulating the Real World: Survey & Resources, which contains our survey \"Simulating the Real World: A Unified Survey of Multimodal Generative Models\" (IEEE TPAMI, 2026) and Awesome-Text2X-Resources. Watch this repository for the latest updates! 🔥",
